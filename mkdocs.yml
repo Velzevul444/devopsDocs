@@ -12,5 +12,3 @@ nav:
   - Главная: index.md
   - Эксплуатация: runbook.md
   - Журнал инцидентов: incidents.md
-
-  - Ошибочная страница: missing.md
